@@ -15,7 +15,7 @@ spec:
         app: converter                    # 4. the label every Pod gets - the same as 3
       annotations:
         prometheus.io/scrape: "true"
-        prometheus.io/port: "8080"          # BLANK 6 - your container's port, IN QUOTES
+        prometheus.io/port: "80"          # BLANK 6 - your container's port, IN QUOTES
         prometheus.io/path: "/metrics"          # BLANK 7 - /metrics (Spring Boot: /actuator/prometheus)
     spec:
       securityContext:
